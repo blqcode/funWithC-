@@ -69,7 +69,7 @@ int main()
     insertAtFront(&head, 7654);
     insertAtFront(&head, 324);
 
-    insertAtEnd(&head, 7654);
-    insertAtEnd(&head, 324);
+    // insertAtEnd(&head, 7654);
+    // insertAtEnd(&head, 324);
     printOut(head);
 }
